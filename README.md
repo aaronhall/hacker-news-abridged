@@ -1,5 +1,7 @@
 # hacker-news-abridged
 
+<img src="images/screenshot.png" alt="Alt Text" width="600">
+
 Scrape the previous day's top Hacker News stories, follow each link, and emit a
 daily digest of 1–2 paragraph summaries as both cache (JSON) and Markdown.
 
