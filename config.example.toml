@@ -1,0 +1,17 @@
+out_dir      = "output"
+cache_dir    = ".cache"
+concurrency  = 6
+max_pages    = 3
+
+[summarizer]
+provider = "openai"                                            # impl key
+model    = "meta-llama/llama-3.3-70b-instruct"                  # free on OpenRouter
+base_url = "https://openrouter.ai/api/v1/chat/completions"
+max_input_chars  = 16000
+max_tokens       = 256
+temperature      = 0.3
+# API key is NEVER read from this file. Set OPENROUTER_API_KEY in your env
+# (e.g. via `sops exec-env .env.sops -- hna ...`).
+
+[source.hn]
+base_url = "https://news.ycombinator.com/front"

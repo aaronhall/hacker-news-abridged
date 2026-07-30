@@ -1,0 +1,67 @@
+---
+source: src/render.rs
+expression: "serde_json::from_str::<serde_json::Value>(&pretty).unwrap()"
+---
+{
+  "date": "2026-07-29",
+  "entries": [
+    {
+      "errors": [],
+      "status": "ok",
+      "story": {
+        "author": "alice",
+        "comments": 311,
+        "id": "42",
+        "points": 9001,
+        "site": "example.com",
+        "title": "Tea & biscuits [urvey]",
+        "url": "https://example.com/post"
+      },
+      "summary": "First paragraph.\n\nSecond paragraph."
+    },
+    {
+      "errors": [],
+      "status": "no_external_link",
+      "story": {
+        "author": "bob",
+        "comments": 5,
+        "id": "43",
+        "points": 200,
+        "site": "",
+        "title": "Ask HN: how do I X?",
+        "url": null
+      }
+    },
+    {
+      "errors": [
+        "no article text found"
+      ],
+      "status": "extract_failed",
+      "story": {
+        "author": "carol",
+        "comments": 8,
+        "id": "44",
+        "points": 100,
+        "site": "nytimes.com",
+        "title": "Paywalled piece",
+        "url": "https://nytimes.com/x"
+      }
+    },
+    {
+      "errors": [
+        "summarizer HTTP 401: bad key"
+      ],
+      "status": "summarize_failed",
+      "story": {
+        "author": "d",
+        "comments": 2,
+        "id": "45",
+        "points": 50,
+        "site": "example.net",
+        "title": "Good source",
+        "url": "https://example.net/a"
+      }
+    }
+  ],
+  "source": "hn_front"
+}

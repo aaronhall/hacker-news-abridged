@@ -1,0 +1,15 @@
+# Build artifacts
+/target
+**/*.rs.bk
+
+# Outputs
+/output
+/.cache
+
+# Local secrets and SOPS config
+.sops.yaml
+/.env.sops
+/.env
+
+# Config
+config.toml

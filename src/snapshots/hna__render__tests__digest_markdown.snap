@@ -1,0 +1,43 @@
+---
+source: src/render.rs
+expression: md
+---
+# Hacker News Abridged — 2026-07-29
+
+_Source: `hn_front` · 4 entries_
+
+## 1. Tea & biscuits \[urvey\]
+
+**9001 points** · [example.com](https://news.ycombinator.com/from?site=example.com) · [discussion](https://news.ycombinator.com/item?id=42) · 311 comments · by [alice](https://news.ycombinator.com/user?id=alice)
+
+First paragraph.
+
+Second paragraph.
+
+[source](https://example.com/post)
+
+## 2. Ask HN: how do I X?
+
+**200 points** · [discussion](https://news.ycombinator.com/item?id=43) · 5 comments · by [bob](https://news.ycombinator.com/user?id=bob)
+
+_[note: no external link; nothing to summarize]_
+
+## 3. Paywalled piece
+
+**100 points** · [nytimes.com](https://news.ycombinator.com/from?site=nytimes.com) · [discussion](https://news.ycombinator.com/item?id=44) · 8 comments · by [carol](https://news.ycombinator.com/user?id=carol)
+
+_[note: article text could not be extracted]_
+
+- _no article text found_
+
+[source](https://nytimes.com/x)
+
+## 4. Good source
+
+**50 points** · [example.net](https://news.ycombinator.com/from?site=example.net) · [discussion](https://news.ycombinator.com/item?id=45) · 2 comments · by [d](https://news.ycombinator.com/user?id=d)
+
+_[note: summarization failed]_
+
+- _summarizer HTTP 401: bad key_
+
+[source](https://example.net/a)
