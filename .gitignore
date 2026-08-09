@@ -13,3 +13,6 @@
 
 # Config
 config.toml
+
+# obsidian
+.obsidian/
